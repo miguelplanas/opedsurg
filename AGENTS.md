@@ -8,9 +8,9 @@ Tests de la oposición de Cirugía Pediátrica para la hermana de Miguel, en htt
 2. Todo cambio de comportamiento lleva su test. **Los tests son la única red**: con merge automático no hay nadie mirando antes de producción.
 3. `cd web && npm test` en verde **antes** de hacer commit.
 4. `git add <fichero>` explícito, **nunca `git commit -am`**. Encadena comandos con `&&`.
-5. `gh pr create --fill` y, si el cambio no es una excepción, `gh pr merge --auto --squash`.
+5. `gh pr create --fill` y `gh pr merge --auto --squash`.
 
-Siguen esperando a Miguel (el check `guard` deja `ok-miguel` pendiente hasta que él pone la etiqueta; **un agente nunca la pone ni la quita**): cambios en los datos de los exámenes (`data/`, `web/public/data/`), en la contraseña (`web/worker/`), en la CI (`.github/`), y borrar funcionalidad.
+Nada espera a Miguel (28-11-2026): el PR se fusiona solo cuando pasa `test`. Los tests son la única red: los cambios en los datos de los exámenes (`data/`, `web/public/data/`) o en la contraseña (`web/worker/`) llevan su test.
 
 ## Despliegue
 
